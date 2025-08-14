@@ -1,0 +1,116 @@
+{
+    "risperidona": {
+        "nomeComercial": "Risperidona",
+        "principioAtivo": "Risperidona",
+        "idadeMinimaAnos": 5,
+        "doseInicial": [0.01, 0.03],
+        "doseManutencao": [0.03, 0.06],
+        "doseMaximaDiaria": 3,
+        "apresentacoes": [
+            {
+                "tipo": "solucao_oral",
+                "concentracao": 1
+            },
+            {
+                "tipo": "comprimido",
+                "dosagens": [0.25, 0.5, 1, 2, 3]
+            }
+        ]
+    },
+    "acido_valproico": {
+        "nomeComercial": "Ácido Valproico / Valproato",
+        "principioAtivo": "Ácido Valproico",
+        "idadeMinimaAnos": 2,
+        "doseInicial": [10, 15],
+        "doseManutencao": [15, 30],
+        "doseMaximaDiaria": 60,
+        "apresentacoes": [
+            {
+                "tipo": "solucao_oral",
+                "concentracao": 50
+            },
+            {
+                "tipo": "comprimido",
+                "dosagens": [250, 500]
+            }
+        ]
+    },
+    "metilfenidato": {
+        "nomeComercial": "Metilfenidato",
+        "principioAtivo": "Cloridrato de Metilfenidato",
+        "idadeMinimaAnos": 6,
+        "doseInicial": [0.3],
+        "doseManutencao": [0.5, 1.0],
+        "doseMaximaDiaria": 60,
+        "apresentacoes": [
+            {
+                "tipo": "comprimido",
+                "dosagens": [5, 10, 20]
+            }
+        ]
+    },
+    "atomoxetina": {
+        "nomeComercial": "Atomoxetina",
+        "principioAtivo": "Atomoxetina",
+        "idadeMinimaAnos": 6,
+        "doseInicial": [0.5],
+        "doseManutencao": [1.2, 1.4],
+        "doseMaximaDiaria": 100,
+        "apresentacoes": [
+            {
+                "tipo": "comprimido",
+                "dosagens": [10, 18, 25, 40, 60, 80, 100]
+            }
+        ]
+    },
+    "carbamazepina": {
+        "nomeComercial": "Carbamazepina",
+        "principioAtivo": "Carbamazepina",
+        "idadeMinimaAnos": 4,
+        "doseInicial": [5, 10],
+        "doseManutencao": [10, 20],
+        "doseMaximaDiaria": 1000,
+        "apresentacoes": [
+            {
+                "tipo": "solucao_oral",
+                "concentracao": 20
+            },
+            {
+                "tipo": "comprimido",
+                "dosagens": [200, 400]
+            }
+        ]
+    },
+    "etossuximida": {
+        "nomeComercial": "Etossuximida",
+        "principioAtivo": "Etossuximida",
+        "idadeMinimaAnos": 3,
+        "doseInicial": [15],
+        "doseManutencao": [20, 40],
+        "doseMaximaDiaria": 1500,
+        "apresentacoes": [
+            {
+                "tipo": "solucao_oral",
+                "concentracao": 50
+            }
+        ]
+    },
+    "aripiprazol": {
+        "nomeComercial": "Aripiprazol",
+        "principioAtivo": "Aripiprazol",
+        "idadeMinimaAnos": 6,
+        "doseInicial": [0.1],
+        "doseManutencao": [0.1, 0.3],
+        "doseMaximaDiaria": 15,
+        "apresentacoes": [
+            {
+                "tipo": "solucao_oral",
+                "concentracao": 1
+            },
+            {
+                "tipo": "comprimido",
+                "dosagens": [5, 10, 15, 20, 30]
+            }
+        ]
+    }
+}
